@@ -76,7 +76,11 @@ A guide will be written shortly. Basicly you want to install PHP 7 and Nginx in 
         ```
 * Linux (Ubuntu) - Apache:
     - Follow This Guide To Setup a LEMP stack from [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04)
-    - Also install php-mbstring
+    - Install php-mbstring and apache rewrite
+      ```
+      sudo a2enmod rewrite
+      sudo service apache2 restart
+      ```
     - Download the latest release from [GitHub releases](https://github.com/Cyberbyte-Studios/CyberWorks-3/releases) into `/var/www/html/cyberworks`.
         ```
         mkdir -p /var/www/html/cyberworks
