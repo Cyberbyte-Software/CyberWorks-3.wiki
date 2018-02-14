@@ -97,6 +97,9 @@ A guide will be written shortly. Basicly you want to install PHP 7 and Nginx in 
         </Directory>
         ```
 
+### Permission
+You will need to make sure you have permissions to create your log file.
+
 ### Composer
 If you do not use a release version and you get an error like `You need to run composer install first. Or use a bundled release` then you have two options. You can either install composer (reccomended on linux systems with shell access) from [getcomposer.org](https://getcomposer.org/download/) or you can make sure to download the bundle version.
 
