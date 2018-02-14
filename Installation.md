@@ -101,10 +101,10 @@ A guide will be written shortly. Basicly you want to install PHP 7 and Nginx in 
 You will need to make sure you have permissions to create your log file.
 
 ### Composer
-If you do not use a release version and you get an error like `You need to run composer install first. Or use a bundled release` then you have two options. You can either install composer (reccomended on linux systems with shell access) from [getcomposer.org](https://getcomposer.org/download/) or you can make sure to download the bundle version.
+If you do not use a release version and you get an error like `You need to run composer install first. Or use a bundled release` then you have two options. You can either install composer (recommended on linux systems with shell access) from [getcomposer.org](https://getcomposer.org/download/) and run `composer install` or you can make sure to download the [latest release](https://github.com/Cyberbyte-Studios/CyberWorks-3/releases/latest) bundle version.
 
 ### Windows
 The platform should be compatible with IIS web server. We are looking to make a guide on how to use this and would like people who are interested in helping us get in contact though Discord.
 
 ### Security
-We reccomend you also deploy SSL for your installations. Guides to do this can be found online after a quick Google. [LetsEncrypt](https://letsencrypt.org/) is a good free SSL certificate provider.
+We recommend you also deploy SSL for your installations. Guides to do this can be found online after a quick Google. [LetsEncrypt](https://letsencrypt.org/) is a good free SSL certificate provider.
